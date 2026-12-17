@@ -1,0 +1,265 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nova AI - Your Smart Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">N</div>
+            <h2>NOVA AI</h2>
+        </div>
+
+        <button class="new-chat" id="newChat">
+            <span>＋</span> New Chat
+        </button>
+
+        <div class="menu-section">
+
+            <p class="menu-title">WORKSPACE</p>
+
+            <a href="#" class="menu-item active">
+                <span>⌂</span> Home
+            </a>
+
+            <a href="#" class="menu-item">
+                <span>◷</span> Recent Views
+            </a>
+
+            <a href="#" class="menu-item" id="favoritesMenu">
+                <span>☆</span> Favorites
+            </a>
+
+        </div>
+
+        <div class="history-section">
+
+             <p class="menu-title">CHAT HISTORY</p>
+
+            <div id="chatHistoryList">
+                <p class="empty-history">No previous chats yet</p>
+             </div>
+
+        </div>
+        <div class="sidebar-bottom">
+
+            <button class="upgrade-btn">
+                ✦ Upgrade to Pro
+            </button>
+
+            <div class="profile">
+
+                <div class="avatar">U</div>
+
+                <div>
+                    <h4>User Account</h4>
+                    <p>Free Plan</p>
+                </div>
+
+                <span class="profile-dots">•••</span>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP NAVIGATION -->
+        <header class="topbar">
+
+            <button class="mobile-menu" id="menuToggle">
+                ☰
+            </button>
+
+            <div class="breadcrumb">
+                <span>Nova AI</span>
+                <span>/</span>
+                <span>Home</span>
+            </div>
+
+            <button class="top-upgrade">
+                ✦ Upgrade
+            </button>
+
+        </header>
+
+
+        <!-- WELCOME SECTION -->
+        <section class="welcome-section">
+
+            <!-- WELCOME INTRO -->
+            <div class="welcome-intro" id="welcomeIntro">
+
+                <div class="welcome-icon">✧</div>
+
+                <p class="welcome-label">
+                    YOUR INTELLIGENT AI ASSISTANT
+                </p>
+
+                <h1>
+                    Hello, <span>Explorer.</span>
+                </h1>
+
+                <h2>
+                    What can I help you with today?
+                </h2>
+
+                <p class="welcome-description">
+                    Ask questions, explore ideas, learn something new
+                    and make your everyday work easier with Nova AI.
+                </p>
+
+                <!-- SUGGESTIONS -->
+                <div class="suggestions">
+
+                    <button class="suggestion-card"
+                        data-prompt="Explain Artificial Intelligence in simple words">
+
+                        <span class="suggestion-icon">✧</span>
+
+                        <span>Learn AI</span>
+
+                        <small>Understand new concepts</small>
+
+                    </button>
+
+
+                    <button class="suggestion-card"
+                        data-prompt="Give me a Python project idea for beginners">
+
+                        <span class="suggestion-icon">⌘</span>
+
+                        <span>Write Code</span>
+
+                        <small>Explore programming ideas</small>
+
+                    </button>
+
+
+                    <button class="suggestion-card"
+                        data-prompt="Give me creative ideas for my next project">
+
+                        <span class="suggestion-icon">✦</span>
+
+                        <span>Get Ideas</span>
+
+                        <small>Discover new possibilities</small>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CHAT MESSAGES - DAY 2 -->
+            <div class="chat-panel" id="chatPanel" hidden>
+
+                <div class="chat-messages" id="chatMessages">
+                </div>
+
+            </div>
+
+
+            <!-- SEARCH BOX -->
+            <div class="search-container">
+
+                <textarea
+                    id="promptInput"
+                    placeholder="Ask Nova AI anything..."
+                    rows="2">
+                </textarea>
+
+                <div class="search-actions">
+
+                    <div class="left-actions">
+
+                        <button class="tool-btn" id="attachBtn">
+                            ＋
+                        </button>
+
+                        <span class="search-hint">
+                            Ask anything
+                        </span>
+
+                    </div>
+
+
+                    <div class="right-actions">
+
+                        <button
+                            class="voice-btn"
+                            id="voiceBtn"
+                            title="Voice input">
+
+                            🎤
+
+                        </button>
+
+
+                        <button
+                            class="send-btn"
+                            id="sendBtn"
+                            title="Send message">
+
+                            ↑
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER -->
+            <footer class="main-footer">
+
+                <p>
+                    Powered by curiosity. Designed by Nova AI.
+                </p>
+
+                <p>
+                    AI can make mistakes. Verify important information.
+                </p>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- NOTIFICATION -->
+<div class="toast" id="toast"></div>
+
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
